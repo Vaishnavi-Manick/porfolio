@@ -490,7 +490,23 @@ background: rgba(20,20,20,0.9);
 }
 
 
+/* Tablet and Mobile Responsive Styles */
+@media (max-width: 1200px) {
+  .myskill {
+    margin: 8rem 8rem;
+  }
+  
+  .project {
+    padding: 4rem 5rem;
+  }
+}
+
 @media (max-width: 1024px) {
+  nav {
+    margin-left: 5%;
+    margin-right: 10%;
+  }
+  
   .intro {
     padding: 0 2rem;
   }
@@ -501,7 +517,7 @@ background: rgba(20,20,20,0.9);
   }
   
   .myskill {
-    margin: 8rem 5rem;
+    margin: 6rem 3rem;
   }
   
   .project {
@@ -566,6 +582,7 @@ background: rgba(20,20,20,0.9);
   .icons {
     justify-content: center;
     gap: 1.5rem;
+    padding: 10px;
   }
   
   .explain {
@@ -627,13 +644,12 @@ background: rgba(20,20,20,0.9);
   }
   
   .cert-grid {
-    margin-top: 30px;
+    grid-template-columns: 1fr;
     gap: 20px;
   }
   
   .cert-card {
     padding: 20px;
-    
   }
   
   .footer {
@@ -662,17 +678,17 @@ background: rgba(20,20,20,0.9);
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .text h1 {
-    font-size: 20px;
+    font-size: 22px;
   }
   
   .text h2 {
-    font-size: 28px;
+    font-size: 32px;
   }
   
-  .myskill > h1, .project > h1, .certifications > h1 {
-    font-size: 26px;
+  .myskill {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   }
   
   .box {
@@ -686,19 +702,209 @@ background: rgba(20,20,20,0.9);
   }
   
   .box h1 {
-    font-size: 12px;
-    padding: 10px;
+    font-size: 13px;
+    padding: 12px;
   }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 15px;
+  }
+  
+  nav h1 {
+    font-size: 20px;
+  }
+  
+  nav li {
+    font-size: 14px;
+  }
+  
+  .intro img {
+    max-width: 250px;
+  }
+  
+  .text {
+    padding: 1.5rem 0.5rem;
+  }
+  
+  .text h1 {
+    font-size: 20px;
+  }
+  
+  .text h2 {
+    font-size: 28px;
+  }
+  
+  .text p {
+    font-size: 14px;
+  }
+  
+  .icons {
+    gap: 1rem;
+    font-size: 20px;
+  }
+  
+  .cvbut button {
+    font-size: 16px;
+    padding: 8px;
+  }
+  
+  .explain {
+    margin: 2rem 0.5rem;
+    gap: 20px;
+  }
+  
+  .card {
+    padding: 20px;
+    max-width: 350px;
+  }
+  
+  .card h2 {
+    font-size: 20px;
+  }
+  
+  .card p {
+    font-size: 16px;
+  }
+  
+  .myskill {
+    margin: 2rem 0.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 15px;
+  }
+  
+  .myskill > h1, .project > h1, .certifications > h1 {
+    font-size: 26px;
+  }
+  
+  .box {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .logo {
+    font-size: 25px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .box h1 {
+    font-size: 11px;
+    padding: 8px;
+  }
+  
+  .project {
+    padding: 2rem 0.5rem;
+  }
+  
+  .project-card {
+    padding: 15px;
+  }
+  
+  .project-card h2 {
+    font-size: 18px;
+  }
+  
+  .project-card p {
+    font-size: 13px;
+  }
+  
+  .tags span {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  
+  .links {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .links a {
+    font-size: 13px;
+    text-align: center;
+  }
+  
+  .certifications {
+    padding: 2rem 0.5rem;
+  }
+  
+  .cert-card {
+    padding: 15px;
+  }
+  
+  .cert-card h3 {
+    font-size: 16px;
+  }
+  
+  .cert-card p {
+    font-size: 13px;
+  }
+  
+  .cert-card a {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+  
+  .footer {
+    padding: 20px 10px;
+  }
+  
+  .footer-content {
+    gap: 20px;
+  }
+  
   .footer-content h2 {
     font-size: 20px;
   }
   
+  .footer-links {
+    gap: 15px;
+  }
+  
   .footer-links a {
-    font-size: 14px;
+    font-size: 13px;
   }
   
   .social-icons a {
-    width: 40px;
-    height: 40px;
+    width: 35px;
+    height: 35px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .text h1 {
+    font-size: 18px;
+  }
+  
+  .text h2 {
+    font-size: 24px;
+  }
+  
+  .myskill > h1, .project > h1, .certifications > h1 {
+    font-size: 22px;
+  }
+  
+  .box {
+    width: 90px;
+    height: 90px;
+  }
+  
+  .logo {
+    font-size: 20px;
+  }
+  
+  .box h1 {
+    font-size: 10px;
+    padding: 5px;
+  }
+  
+  .footer-links {
+    gap: 10px;
+  }
+  
+  .footer-links a {
+    font-size: 12px;
   }
 }
