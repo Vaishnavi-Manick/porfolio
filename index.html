@@ -86,13 +86,13 @@
     <div class="logo">
         <i class="fa-brands fa-html5 html-logo" style="color:orangered"></i>
     </div>
-    <h1 style="margin-left:35px">Html</h1>
+    <h1 >Html</h1>
 </div>
 <div class="box">
     <div class="logo">
        <i class="fa-brands fa-css3-alt" style="color:rgb(75, 132, 229)"></i>
     </div>
-    <h1 style="margin-left:35px">Css3</h1>
+    <h1 >Css3</h1>
 </div>
 <div class="box">
     <div class="logo">
@@ -104,43 +104,43 @@
     <div class="logo">
         <i class="fa-brands fa-python" style="color:rgb(19, 204, 43)"></i>
     </div>
-    <h1 style="margin-left:20px">Python</h1>
+    <h1>Python</h1>
 </div>
 <div class="box">
     <div class="logo">
         <i class="fa-brands fa-java" style="color:rgb(198, 131, 50)"></i>
     </div>
-    <h1 style="margin-left:35px">Java</h1>
+    <h1>Java</h1>
 </div>
 <div class="box">
     <div class="logo">
         <i class="fa-brands fa-c" style="color:rgb(50, 161, 198)"></i>
     </div>
-    <h1 style="margin-left:10px">Language</h1>
+    <h1>Language</h1>
 </div>
 <div class="box">
     <div class="logo">
         <i class="fa-brands fa-github" style="color:rgb(255, 255, 255)"></i>
     </div>
-    <h1 style="margin-left:20px">Github</h1>
+    <h1>Github</h1>
 </div>
 <div class="box">
     <div class="logo">
         <i class="fa-brands fa-git-alt" style="color:rgb(255, 255, 255)"></i>
     </div>
-    <h1 style="margin-left:45px">Git</h1>
+    <h1>Git</h1>
 </div>
 <div class="box">
     <div class="logo">
         <i class="fa-solid fa-eye" style="color:rgb(255, 255, 255)"></i>
     </div>
-    <h1 style="margin-left:10px">Open CV</h1>
+    <h1>Open CV</h1>
 </div>
 <div class="box">
     <div class="logo">
         <i class="fa-solid fa-chart-line" style="color:rgb(255, 255, 255)"></i>
     </div>
-    <h1 style="margin-left:px">Matplotlib</h1>
+    <h1>Matplotlib</h1>
 </div>
 </div>
 <div id="projects" class="project">
@@ -156,8 +156,8 @@
                 <span>Css</span>
             </div>
             <div class="links">
-                <a href="#home">Live Demo →</a>
-                <a href="">Veiw Code →</a>
+                <a href="https://vaishnavimanick.netlify.app/">Live Demo →</a>
+                <a href="https://github.com/Vaishnavi-Manick/porfolio.git">Veiw Code →</a>
             </div>
     </div>
     <div class="project-card">
@@ -286,4 +286,29 @@
 
 
 </body>
+<script>
+function toggleMenu() {
+    const navMenu = document.getElementById('navMenu');
+    const menuIcon = document.querySelector('.mobile-menu i');
+    
+    navMenu.classList.toggle('active');
+    
+    if (navMenu.classList.contains('active')) {
+        menuIcon.classList.remove('fa-bars');
+        menuIcon.classList.add('fa-times');
+    } else {
+        menuIcon.classList.remove('fa-times');
+        menuIcon.classList.add('fa-bars');
+    }
+}
+
+function closeMenu() {
+    const navMenu = document.getElementById('navMenu');
+    const menuIcon = document.querySelector('.mobile-menu i');
+    
+    navMenu.classList.remove('active');
+    menuIcon.classList.remove('fa-times');
+    menuIcon.classList.add('fa-bars');
+}
+</script>
 </html>
